@@ -1,0 +1,98 @@
+@font-face {
+  font-family: Inter;
+  src: url("inter-variable.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: dark;
+  --page: #141414;
+  --panel: #1f1f1f;
+  --button: #333;
+  --text: #fff;
+  --accent: #c4f82a;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+  min-height: 100svh;
+  margin: 0;
+  padding: 1.5rem;
+  background: var(--page);
+  color: var(--text);
+  font: 400 0.875rem/1.5 Inter, system-ui, sans-serif;
+}
+
+.profile {
+  width: min(100%, 24rem);
+  padding: 2.5rem;
+  border-radius: 0.75rem;
+  background: var(--panel);
+  text-align: center;
+}
+
+.profile-avatar {
+  display: block;
+  margin: 0 auto 1.5rem;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+h1 {
+  margin: 0 0 0.25rem;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.profile-location {
+  margin: 0;
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.profile-bio {
+  margin: 1.5rem 0;
+}
+
+.social-links {
+  display: grid;
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.social-links a {
+  display: block;
+  padding: 0.75rem;
+  border-radius: 0.5rem;
+  background: var(--button);
+  color: inherit;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.social-links a:hover,
+.social-links a:focus-visible {
+  background: var(--accent);
+  color: var(--page);
+}
+
+.social-links a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+@media (max-width: 28rem) {
+  .profile {
+    padding: 1.5rem;
+  }
+}
